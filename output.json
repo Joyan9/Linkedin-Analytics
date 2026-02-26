@@ -1,0 +1,5897 @@
+{
+  "summary": {
+    "total_impressions": 77988,
+    "members_reached": 39050,
+    "total_followers": 650,
+    "avg_engagement_rate": 1.113,
+    "date_range_start": "2025-02-27",
+    "date_range_end": "2026-02-26"
+  },
+  "engagement": [
+    {
+      "date": "2025-02-27",
+      "impressions": 30,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2025-02"
+    },
+    {
+      "date": "2025-02-28",
+      "impressions": 50,
+      "engagements": 1,
+      "engagement_rate": 2.0,
+      "day_of_week": "Friday",
+      "month": "2025-02"
+    },
+    {
+      "date": "2025-03-01",
+      "impressions": 40,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Saturday",
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-02",
+      "impressions": 15,
+      "engagements": 1,
+      "engagement_rate": 6.667,
+      "day_of_week": "Sunday",
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-03",
+      "impressions": 20,
+      "engagements": 2,
+      "engagement_rate": 10.0,
+      "day_of_week": "Monday",
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-04",
+      "impressions": 15,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-05",
+      "impressions": 39,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-06",
+      "impressions": 36,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-07",
+      "impressions": 20,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-08",
+      "impressions": 14,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Saturday",
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-09",
+      "impressions": 27,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Sunday",
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-10",
+      "impressions": 120,
+      "engagements": 6,
+      "engagement_rate": 5.0,
+      "day_of_week": "Monday",
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-11",
+      "impressions": 4198,
+      "engagements": 22,
+      "engagement_rate": 0.524,
+      "day_of_week": "Tuesday",
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-12",
+      "impressions": 4022,
+      "engagements": 23,
+      "engagement_rate": 0.572,
+      "day_of_week": "Wednesday",
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-13",
+      "impressions": 1903,
+      "engagements": 10,
+      "engagement_rate": 0.525,
+      "day_of_week": "Thursday",
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-14",
+      "impressions": 932,
+      "engagements": 6,
+      "engagement_rate": 0.644,
+      "day_of_week": "Friday",
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-15",
+      "impressions": 957,
+      "engagements": 7,
+      "engagement_rate": 0.731,
+      "day_of_week": "Saturday",
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-16",
+      "impressions": 3203,
+      "engagements": 20,
+      "engagement_rate": 0.624,
+      "day_of_week": "Sunday",
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-17",
+      "impressions": 5062,
+      "engagements": 39,
+      "engagement_rate": 0.77,
+      "day_of_week": "Monday",
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-18",
+      "impressions": 2612,
+      "engagements": 16,
+      "engagement_rate": 0.613,
+      "day_of_week": "Tuesday",
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-19",
+      "impressions": 1414,
+      "engagements": 14,
+      "engagement_rate": 0.99,
+      "day_of_week": "Wednesday",
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-20",
+      "impressions": 1153,
+      "engagements": 16,
+      "engagement_rate": 1.388,
+      "day_of_week": "Thursday",
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-21",
+      "impressions": 913,
+      "engagements": 4,
+      "engagement_rate": 0.438,
+      "day_of_week": "Friday",
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-22",
+      "impressions": 808,
+      "engagements": 5,
+      "engagement_rate": 0.619,
+      "day_of_week": "Saturday",
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-23",
+      "impressions": 899,
+      "engagements": 7,
+      "engagement_rate": 0.779,
+      "day_of_week": "Sunday",
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-24",
+      "impressions": 1164,
+      "engagements": 10,
+      "engagement_rate": 0.859,
+      "day_of_week": "Monday",
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-25",
+      "impressions": 167,
+      "engagements": 1,
+      "engagement_rate": 0.599,
+      "day_of_week": "Tuesday",
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-26",
+      "impressions": 18,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-27",
+      "impressions": 36,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-28",
+      "impressions": 43,
+      "engagements": 1,
+      "engagement_rate": 2.326,
+      "day_of_week": "Friday",
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-29",
+      "impressions": 13,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Saturday",
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-30",
+      "impressions": 31,
+      "engagements": 1,
+      "engagement_rate": 3.226,
+      "day_of_week": "Sunday",
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-31",
+      "impressions": 30,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Monday",
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-04-01",
+      "impressions": 25,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-02",
+      "impressions": 30,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-03",
+      "impressions": 10,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-04",
+      "impressions": 216,
+      "engagements": 4,
+      "engagement_rate": 1.852,
+      "day_of_week": "Friday",
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-05",
+      "impressions": 92,
+      "engagements": 2,
+      "engagement_rate": 2.174,
+      "day_of_week": "Saturday",
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-06",
+      "impressions": 39,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Sunday",
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-07",
+      "impressions": 176,
+      "engagements": 5,
+      "engagement_rate": 2.841,
+      "day_of_week": "Monday",
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-08",
+      "impressions": 302,
+      "engagements": 16,
+      "engagement_rate": 5.298,
+      "day_of_week": "Tuesday",
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-09",
+      "impressions": 138,
+      "engagements": 1,
+      "engagement_rate": 0.725,
+      "day_of_week": "Wednesday",
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-10",
+      "impressions": 5177,
+      "engagements": 21,
+      "engagement_rate": 0.406,
+      "day_of_week": "Thursday",
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-11",
+      "impressions": 5792,
+      "engagements": 22,
+      "engagement_rate": 0.38,
+      "day_of_week": "Friday",
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-12",
+      "impressions": 1862,
+      "engagements": 9,
+      "engagement_rate": 0.483,
+      "day_of_week": "Saturday",
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-13",
+      "impressions": 1442,
+      "engagements": 10,
+      "engagement_rate": 0.693,
+      "day_of_week": "Sunday",
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-14",
+      "impressions": 1137,
+      "engagements": 4,
+      "engagement_rate": 0.352,
+      "day_of_week": "Monday",
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-15",
+      "impressions": 571,
+      "engagements": 10,
+      "engagement_rate": 1.751,
+      "day_of_week": "Tuesday",
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-16",
+      "impressions": 334,
+      "engagements": 1,
+      "engagement_rate": 0.299,
+      "day_of_week": "Wednesday",
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-17",
+      "impressions": 185,
+      "engagements": 1,
+      "engagement_rate": 0.541,
+      "day_of_week": "Thursday",
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-18",
+      "impressions": 397,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-19",
+      "impressions": 237,
+      "engagements": 4,
+      "engagement_rate": 1.688,
+      "day_of_week": "Saturday",
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-20",
+      "impressions": 584,
+      "engagements": 2,
+      "engagement_rate": 0.342,
+      "day_of_week": "Sunday",
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-21",
+      "impressions": 696,
+      "engagements": 1,
+      "engagement_rate": 0.144,
+      "day_of_week": "Monday",
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-22",
+      "impressions": 45,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-23",
+      "impressions": 43,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-24",
+      "impressions": 33,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-25",
+      "impressions": 20,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-26",
+      "impressions": 26,
+      "engagements": 1,
+      "engagement_rate": 3.846,
+      "day_of_week": "Saturday",
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-27",
+      "impressions": 64,
+      "engagements": 4,
+      "engagement_rate": 6.25,
+      "day_of_week": "Sunday",
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-28",
+      "impressions": 125,
+      "engagements": 10,
+      "engagement_rate": 8.0,
+      "day_of_week": "Monday",
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-29",
+      "impressions": 68,
+      "engagements": 3,
+      "engagement_rate": 4.412,
+      "day_of_week": "Tuesday",
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-30",
+      "impressions": 32,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-05-01",
+      "impressions": 32,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-02",
+      "impressions": 21,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-03",
+      "impressions": 15,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Saturday",
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-04",
+      "impressions": 18,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Sunday",
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-05",
+      "impressions": 15,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Monday",
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-06",
+      "impressions": 20,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-07",
+      "impressions": 15,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-08",
+      "impressions": 20,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-09",
+      "impressions": 9,
+      "engagements": 1,
+      "engagement_rate": 11.111,
+      "day_of_week": "Friday",
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-10",
+      "impressions": 107,
+      "engagements": 3,
+      "engagement_rate": 2.804,
+      "day_of_week": "Saturday",
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-11",
+      "impressions": 489,
+      "engagements": 15,
+      "engagement_rate": 3.067,
+      "day_of_week": "Sunday",
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-12",
+      "impressions": 547,
+      "engagements": 8,
+      "engagement_rate": 1.463,
+      "day_of_week": "Monday",
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-13",
+      "impressions": 321,
+      "engagements": 1,
+      "engagement_rate": 0.312,
+      "day_of_week": "Tuesday",
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-14",
+      "impressions": 426,
+      "engagements": 7,
+      "engagement_rate": 1.643,
+      "day_of_week": "Wednesday",
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-15",
+      "impressions": 262,
+      "engagements": 4,
+      "engagement_rate": 1.527,
+      "day_of_week": "Thursday",
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-16",
+      "impressions": 23,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-17",
+      "impressions": 23,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Saturday",
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-18",
+      "impressions": 20,
+      "engagements": 1,
+      "engagement_rate": 5.0,
+      "day_of_week": "Sunday",
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-19",
+      "impressions": 53,
+      "engagements": 3,
+      "engagement_rate": 5.66,
+      "day_of_week": "Monday",
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-20",
+      "impressions": 15,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-21",
+      "impressions": 24,
+      "engagements": 1,
+      "engagement_rate": 4.167,
+      "day_of_week": "Wednesday",
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-22",
+      "impressions": 39,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-23",
+      "impressions": 20,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-24",
+      "impressions": 12,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Saturday",
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-25",
+      "impressions": 9,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Sunday",
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-26",
+      "impressions": 3,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Monday",
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-27",
+      "impressions": 11,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-28",
+      "impressions": 5,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-29",
+      "impressions": 2,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-30",
+      "impressions": 12,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-31",
+      "impressions": 12,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Saturday",
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-06-01",
+      "impressions": 20,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Sunday",
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-02",
+      "impressions": 22,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Monday",
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-03",
+      "impressions": 9,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-04",
+      "impressions": 12,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-05",
+      "impressions": 104,
+      "engagements": 4,
+      "engagement_rate": 3.846,
+      "day_of_week": "Thursday",
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-06",
+      "impressions": 59,
+      "engagements": 3,
+      "engagement_rate": 5.085,
+      "day_of_week": "Friday",
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-07",
+      "impressions": 39,
+      "engagements": 3,
+      "engagement_rate": 7.692,
+      "day_of_week": "Saturday",
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-08",
+      "impressions": 14,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Sunday",
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-09",
+      "impressions": 16,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Monday",
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-10",
+      "impressions": 16,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-11",
+      "impressions": 15,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-12",
+      "impressions": 13,
+      "engagements": 1,
+      "engagement_rate": 7.692,
+      "day_of_week": "Thursday",
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-13",
+      "impressions": 5,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-14",
+      "impressions": 3,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Saturday",
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-15",
+      "impressions": 6,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Sunday",
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-16",
+      "impressions": 5,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Monday",
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-17",
+      "impressions": 5,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-18",
+      "impressions": 7,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-19",
+      "impressions": 10,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-20",
+      "impressions": 5,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-21",
+      "impressions": 9,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Saturday",
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-22",
+      "impressions": 9,
+      "engagements": 1,
+      "engagement_rate": 11.111,
+      "day_of_week": "Sunday",
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-23",
+      "impressions": 15,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Monday",
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-24",
+      "impressions": 3,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-25",
+      "impressions": 6,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-26",
+      "impressions": 3,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-27",
+      "impressions": 12,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-28",
+      "impressions": 4,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Saturday",
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-29",
+      "impressions": 18,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Sunday",
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-30",
+      "impressions": 3,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Monday",
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-07-01",
+      "impressions": 6,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-02",
+      "impressions": 6,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-03",
+      "impressions": 1,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-04",
+      "impressions": 10,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-05",
+      "impressions": 2,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Saturday",
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-06",
+      "impressions": 3,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Sunday",
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-07",
+      "impressions": 2,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Monday",
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-08",
+      "impressions": 2,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-09",
+      "impressions": 2,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-10",
+      "impressions": 1,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-11",
+      "impressions": 1,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-12",
+      "impressions": 2,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Saturday",
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-13",
+      "impressions": 1,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Sunday",
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-14",
+      "impressions": 1,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Monday",
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-15",
+      "impressions": 4,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-16",
+      "impressions": 3,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-17",
+      "impressions": 0,
+      "engagements": 0,
+      "engagement_rate": 0,
+      "day_of_week": "Thursday",
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-18",
+      "impressions": 73,
+      "engagements": 3,
+      "engagement_rate": 4.11,
+      "day_of_week": "Friday",
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-19",
+      "impressions": 70,
+      "engagements": 3,
+      "engagement_rate": 4.286,
+      "day_of_week": "Saturday",
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-20",
+      "impressions": 27,
+      "engagements": 1,
+      "engagement_rate": 3.704,
+      "day_of_week": "Sunday",
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-21",
+      "impressions": 17,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Monday",
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-22",
+      "impressions": 15,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-23",
+      "impressions": 16,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-24",
+      "impressions": 5,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-25",
+      "impressions": 5,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-26",
+      "impressions": 6,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Saturday",
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-27",
+      "impressions": 4,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Sunday",
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-28",
+      "impressions": 19,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Monday",
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-29",
+      "impressions": 9,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-30",
+      "impressions": 13,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-31",
+      "impressions": 1,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-08-01",
+      "impressions": 1,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-02",
+      "impressions": 5,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Saturday",
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-03",
+      "impressions": 4,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Sunday",
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-04",
+      "impressions": 8,
+      "engagements": 1,
+      "engagement_rate": 12.5,
+      "day_of_week": "Monday",
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-05",
+      "impressions": 8,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-06",
+      "impressions": 4,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-07",
+      "impressions": 2,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-08",
+      "impressions": 3,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-09",
+      "impressions": 1,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Saturday",
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-10",
+      "impressions": 3,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Sunday",
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-11",
+      "impressions": 6,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Monday",
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-12",
+      "impressions": 1,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-13",
+      "impressions": 0,
+      "engagements": 0,
+      "engagement_rate": 0,
+      "day_of_week": "Wednesday",
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-14",
+      "impressions": 5,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-15",
+      "impressions": 45,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-16",
+      "impressions": 0,
+      "engagements": 0,
+      "engagement_rate": 0,
+      "day_of_week": "Saturday",
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-17",
+      "impressions": 1,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Sunday",
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-18",
+      "impressions": 2,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Monday",
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-19",
+      "impressions": 5,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-20",
+      "impressions": 0,
+      "engagements": 0,
+      "engagement_rate": 0,
+      "day_of_week": "Wednesday",
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-21",
+      "impressions": 3,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-22",
+      "impressions": 4,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-23",
+      "impressions": 1,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Saturday",
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-24",
+      "impressions": 1,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Sunday",
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-25",
+      "impressions": 0,
+      "engagements": 0,
+      "engagement_rate": 0,
+      "day_of_week": "Monday",
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-26",
+      "impressions": 3,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-27",
+      "impressions": 0,
+      "engagements": 0,
+      "engagement_rate": 0,
+      "day_of_week": "Wednesday",
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-28",
+      "impressions": 4,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-29",
+      "impressions": 8,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-30",
+      "impressions": 5,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Saturday",
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-31",
+      "impressions": 3,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Sunday",
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-09-01",
+      "impressions": 0,
+      "engagements": 0,
+      "engagement_rate": 0,
+      "day_of_week": "Monday",
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-02",
+      "impressions": 1,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-03",
+      "impressions": 2,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-04",
+      "impressions": 0,
+      "engagements": 0,
+      "engagement_rate": 0,
+      "day_of_week": "Thursday",
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-05",
+      "impressions": 1,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-06",
+      "impressions": 0,
+      "engagements": 0,
+      "engagement_rate": 0,
+      "day_of_week": "Saturday",
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-07",
+      "impressions": 2,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Sunday",
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-08",
+      "impressions": 0,
+      "engagements": 0,
+      "engagement_rate": 0,
+      "day_of_week": "Monday",
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-09",
+      "impressions": 5,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-10",
+      "impressions": 5,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-11",
+      "impressions": 1,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-12",
+      "impressions": 0,
+      "engagements": 0,
+      "engagement_rate": 0,
+      "day_of_week": "Friday",
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-13",
+      "impressions": 3,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Saturday",
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-14",
+      "impressions": 2,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Sunday",
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-15",
+      "impressions": 48,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Monday",
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-16",
+      "impressions": 10,
+      "engagements": 1,
+      "engagement_rate": 10.0,
+      "day_of_week": "Tuesday",
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-17",
+      "impressions": 5,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-18",
+      "impressions": 4,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-19",
+      "impressions": 1,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-20",
+      "impressions": 0,
+      "engagements": 0,
+      "engagement_rate": 0,
+      "day_of_week": "Saturday",
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-21",
+      "impressions": 0,
+      "engagements": 0,
+      "engagement_rate": 0,
+      "day_of_week": "Sunday",
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-22",
+      "impressions": 1,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Monday",
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-23",
+      "impressions": 0,
+      "engagements": 0,
+      "engagement_rate": 0,
+      "day_of_week": "Tuesday",
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-24",
+      "impressions": 5,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-25",
+      "impressions": 0,
+      "engagements": 0,
+      "engagement_rate": 0,
+      "day_of_week": "Thursday",
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-26",
+      "impressions": 0,
+      "engagements": 0,
+      "engagement_rate": 0,
+      "day_of_week": "Friday",
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-27",
+      "impressions": 1,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Saturday",
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-28",
+      "impressions": 2,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Sunday",
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-29",
+      "impressions": 1,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Monday",
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-30",
+      "impressions": 0,
+      "engagements": 0,
+      "engagement_rate": 0,
+      "day_of_week": "Tuesday",
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-10-01",
+      "impressions": 0,
+      "engagements": 0,
+      "engagement_rate": 0,
+      "day_of_week": "Wednesday",
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-02",
+      "impressions": 9,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-03",
+      "impressions": 3,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-04",
+      "impressions": 2,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Saturday",
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-05",
+      "impressions": 0,
+      "engagements": 0,
+      "engagement_rate": 0,
+      "day_of_week": "Sunday",
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-06",
+      "impressions": 1,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Monday",
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-07",
+      "impressions": 0,
+      "engagements": 0,
+      "engagement_rate": 0,
+      "day_of_week": "Tuesday",
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-08",
+      "impressions": 1,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-09",
+      "impressions": 0,
+      "engagements": 0,
+      "engagement_rate": 0,
+      "day_of_week": "Thursday",
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-10",
+      "impressions": 2,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-11",
+      "impressions": 0,
+      "engagements": 0,
+      "engagement_rate": 0,
+      "day_of_week": "Saturday",
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-12",
+      "impressions": 0,
+      "engagements": 0,
+      "engagement_rate": 0,
+      "day_of_week": "Sunday",
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-13",
+      "impressions": 7,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Monday",
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-14",
+      "impressions": 0,
+      "engagements": 0,
+      "engagement_rate": 0,
+      "day_of_week": "Tuesday",
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-15",
+      "impressions": 4,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-16",
+      "impressions": 1,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-17",
+      "impressions": 8,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-18",
+      "impressions": 5,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Saturday",
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-19",
+      "impressions": 1,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Sunday",
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-20",
+      "impressions": 2,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Monday",
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-21",
+      "impressions": 2,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-22",
+      "impressions": 43,
+      "engagements": 1,
+      "engagement_rate": 2.326,
+      "day_of_week": "Wednesday",
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-23",
+      "impressions": 213,
+      "engagements": 10,
+      "engagement_rate": 4.695,
+      "day_of_week": "Thursday",
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-24",
+      "impressions": 100,
+      "engagements": 2,
+      "engagement_rate": 2.0,
+      "day_of_week": "Friday",
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-25",
+      "impressions": 25,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Saturday",
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-26",
+      "impressions": 34,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Sunday",
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-27",
+      "impressions": 49,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Monday",
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-28",
+      "impressions": 26,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-29",
+      "impressions": 55,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-30",
+      "impressions": 25,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-31",
+      "impressions": 6,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-11-01",
+      "impressions": 15,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Saturday",
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-02",
+      "impressions": 16,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Sunday",
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-03",
+      "impressions": 26,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Monday",
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-04",
+      "impressions": 8,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-05",
+      "impressions": 15,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-06",
+      "impressions": 134,
+      "engagements": 4,
+      "engagement_rate": 2.985,
+      "day_of_week": "Thursday",
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-07",
+      "impressions": 254,
+      "engagements": 10,
+      "engagement_rate": 3.937,
+      "day_of_week": "Friday",
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-08",
+      "impressions": 733,
+      "engagements": 12,
+      "engagement_rate": 1.637,
+      "day_of_week": "Saturday",
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-09",
+      "impressions": 205,
+      "engagements": 2,
+      "engagement_rate": 0.976,
+      "day_of_week": "Sunday",
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-10",
+      "impressions": 116,
+      "engagements": 3,
+      "engagement_rate": 2.586,
+      "day_of_week": "Monday",
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-11",
+      "impressions": 68,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-12",
+      "impressions": 46,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-13",
+      "impressions": 32,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-14",
+      "impressions": 28,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-15",
+      "impressions": 13,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Saturday",
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-16",
+      "impressions": 30,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Sunday",
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-17",
+      "impressions": 49,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Monday",
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-18",
+      "impressions": 18,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-19",
+      "impressions": 24,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-20",
+      "impressions": 22,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-21",
+      "impressions": 7,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-22",
+      "impressions": 14,
+      "engagements": 4,
+      "engagement_rate": 28.571,
+      "day_of_week": "Saturday",
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-23",
+      "impressions": 24,
+      "engagements": 1,
+      "engagement_rate": 4.167,
+      "day_of_week": "Sunday",
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-24",
+      "impressions": 20,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Monday",
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-25",
+      "impressions": 11,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-26",
+      "impressions": 10,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-27",
+      "impressions": 7,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-28",
+      "impressions": 20,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-29",
+      "impressions": 7,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Saturday",
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-30",
+      "impressions": 6,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Sunday",
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-12-01",
+      "impressions": 14,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Monday",
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-02",
+      "impressions": 8,
+      "engagements": 1,
+      "engagement_rate": 12.5,
+      "day_of_week": "Tuesday",
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-03",
+      "impressions": 6,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-04",
+      "impressions": 6,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-05",
+      "impressions": 3,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-06",
+      "impressions": 1,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Saturday",
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-07",
+      "impressions": 1,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Sunday",
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-08",
+      "impressions": 1,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Monday",
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-09",
+      "impressions": 0,
+      "engagements": 0,
+      "engagement_rate": 0,
+      "day_of_week": "Tuesday",
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-10",
+      "impressions": 6,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-11",
+      "impressions": 1,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-12",
+      "impressions": 1,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-13",
+      "impressions": 0,
+      "engagements": 0,
+      "engagement_rate": 0,
+      "day_of_week": "Saturday",
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-14",
+      "impressions": 1,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Sunday",
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-15",
+      "impressions": 0,
+      "engagements": 0,
+      "engagement_rate": 0,
+      "day_of_week": "Monday",
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-16",
+      "impressions": 6,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-17",
+      "impressions": 2,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-18",
+      "impressions": 4,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-19",
+      "impressions": 1,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-20",
+      "impressions": 2,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Saturday",
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-21",
+      "impressions": 2,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Sunday",
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-22",
+      "impressions": 5,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Monday",
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-23",
+      "impressions": 2,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-24",
+      "impressions": 9,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-25",
+      "impressions": 2,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-26",
+      "impressions": 87,
+      "engagements": 3,
+      "engagement_rate": 3.448,
+      "day_of_week": "Friday",
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-27",
+      "impressions": 51,
+      "engagements": 1,
+      "engagement_rate": 1.961,
+      "day_of_week": "Saturday",
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-28",
+      "impressions": 37,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Sunday",
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-29",
+      "impressions": 47,
+      "engagements": 1,
+      "engagement_rate": 2.128,
+      "day_of_week": "Monday",
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-30",
+      "impressions": 34,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-31",
+      "impressions": 23,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2025-12"
+    },
+    {
+      "date": "2026-01-01",
+      "impressions": 26,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-02",
+      "impressions": 55,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-03",
+      "impressions": 5,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Saturday",
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-04",
+      "impressions": 7,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Sunday",
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-05",
+      "impressions": 6,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Monday",
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-06",
+      "impressions": 2,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-07",
+      "impressions": 18,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-08",
+      "impressions": 0,
+      "engagements": 0,
+      "engagement_rate": 0,
+      "day_of_week": "Thursday",
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-09",
+      "impressions": 7,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-10",
+      "impressions": 0,
+      "engagements": 0,
+      "engagement_rate": 0,
+      "day_of_week": "Saturday",
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-11",
+      "impressions": 4,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Sunday",
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-12",
+      "impressions": 7,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Monday",
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-13",
+      "impressions": 12,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-14",
+      "impressions": 2,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-15",
+      "impressions": 15,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-16",
+      "impressions": 4,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Friday",
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-17",
+      "impressions": 1,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Saturday",
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-18",
+      "impressions": 0,
+      "engagements": 0,
+      "engagement_rate": 0,
+      "day_of_week": "Sunday",
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-19",
+      "impressions": 1,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Monday",
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-20",
+      "impressions": 5,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-21",
+      "impressions": 9,
+      "engagements": 1,
+      "engagement_rate": 11.111,
+      "day_of_week": "Wednesday",
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-22",
+      "impressions": 4,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-23",
+      "impressions": 11,
+      "engagements": 1,
+      "engagement_rate": 9.091,
+      "day_of_week": "Friday",
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-24",
+      "impressions": 0,
+      "engagements": 0,
+      "engagement_rate": 0,
+      "day_of_week": "Saturday",
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-25",
+      "impressions": 3,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Sunday",
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-26",
+      "impressions": 7524,
+      "engagements": 161,
+      "engagement_rate": 2.14,
+      "day_of_week": "Monday",
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-27",
+      "impressions": 5577,
+      "engagements": 85,
+      "engagement_rate": 1.524,
+      "day_of_week": "Tuesday",
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-28",
+      "impressions": 1141,
+      "engagements": 13,
+      "engagement_rate": 1.139,
+      "day_of_week": "Wednesday",
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-29",
+      "impressions": 1051,
+      "engagements": 10,
+      "engagement_rate": 0.951,
+      "day_of_week": "Thursday",
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-30",
+      "impressions": 1002,
+      "engagements": 18,
+      "engagement_rate": 1.796,
+      "day_of_week": "Friday",
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-31",
+      "impressions": 586,
+      "engagements": 10,
+      "engagement_rate": 1.706,
+      "day_of_week": "Saturday",
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-02-01",
+      "impressions": 594,
+      "engagements": 10,
+      "engagement_rate": 1.684,
+      "day_of_week": "Sunday",
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-02",
+      "impressions": 467,
+      "engagements": 7,
+      "engagement_rate": 1.499,
+      "day_of_week": "Monday",
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-03",
+      "impressions": 1063,
+      "engagements": 34,
+      "engagement_rate": 3.198,
+      "day_of_week": "Tuesday",
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-04",
+      "impressions": 369,
+      "engagements": 7,
+      "engagement_rate": 1.897,
+      "day_of_week": "Wednesday",
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-05",
+      "impressions": 184,
+      "engagements": 6,
+      "engagement_rate": 3.261,
+      "day_of_week": "Thursday",
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-06",
+      "impressions": 130,
+      "engagements": 3,
+      "engagement_rate": 2.308,
+      "day_of_week": "Friday",
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-07",
+      "impressions": 84,
+      "engagements": 1,
+      "engagement_rate": 1.19,
+      "day_of_week": "Saturday",
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-08",
+      "impressions": 68,
+      "engagements": 1,
+      "engagement_rate": 1.471,
+      "day_of_week": "Sunday",
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-09",
+      "impressions": 72,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Monday",
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-10",
+      "impressions": 117,
+      "engagements": 3,
+      "engagement_rate": 2.564,
+      "day_of_week": "Tuesday",
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-11",
+      "impressions": 63,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Wednesday",
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-12",
+      "impressions": 76,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Thursday",
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-13",
+      "impressions": 98,
+      "engagements": 1,
+      "engagement_rate": 1.02,
+      "day_of_week": "Friday",
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-14",
+      "impressions": 77,
+      "engagements": 1,
+      "engagement_rate": 1.299,
+      "day_of_week": "Saturday",
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-15",
+      "impressions": 122,
+      "engagements": 3,
+      "engagement_rate": 2.459,
+      "day_of_week": "Sunday",
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-16",
+      "impressions": 127,
+      "engagements": 2,
+      "engagement_rate": 1.575,
+      "day_of_week": "Monday",
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-17",
+      "impressions": 50,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-18",
+      "impressions": 209,
+      "engagements": 13,
+      "engagement_rate": 6.22,
+      "day_of_week": "Wednesday",
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-19",
+      "impressions": 73,
+      "engagements": 2,
+      "engagement_rate": 2.74,
+      "day_of_week": "Thursday",
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-20",
+      "impressions": 71,
+      "engagements": 2,
+      "engagement_rate": 2.817,
+      "day_of_week": "Friday",
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-21",
+      "impressions": 38,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Saturday",
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-22",
+      "impressions": 47,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Sunday",
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-23",
+      "impressions": 30,
+      "engagements": 1,
+      "engagement_rate": 3.333,
+      "day_of_week": "Monday",
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-24",
+      "impressions": 34,
+      "engagements": 0,
+      "engagement_rate": 0.0,
+      "day_of_week": "Tuesday",
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-25",
+      "impressions": 126,
+      "engagements": 8,
+      "engagement_rate": 6.349,
+      "day_of_week": "Wednesday",
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-26",
+      "impressions": 17,
+      "engagements": 1,
+      "engagement_rate": 5.882,
+      "day_of_week": "Thursday",
+      "month": "2026-02"
+    }
+  ],
+  "followers": [
+    {
+      "date": "2025-02-27",
+      "new_followers": 0,
+      "cumulative": 0,
+      "month": "2025-02"
+    },
+    {
+      "date": "2025-02-28",
+      "new_followers": 1,
+      "cumulative": 1,
+      "month": "2025-02"
+    },
+    {
+      "date": "2025-03-01",
+      "new_followers": 0,
+      "cumulative": 1,
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-02",
+      "new_followers": 0,
+      "cumulative": 1,
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-03",
+      "new_followers": 0,
+      "cumulative": 1,
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-04",
+      "new_followers": 0,
+      "cumulative": 1,
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-05",
+      "new_followers": 0,
+      "cumulative": 1,
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-06",
+      "new_followers": 1,
+      "cumulative": 2,
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-07",
+      "new_followers": 0,
+      "cumulative": 2,
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-08",
+      "new_followers": 0,
+      "cumulative": 2,
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-09",
+      "new_followers": 0,
+      "cumulative": 2,
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-10",
+      "new_followers": 0,
+      "cumulative": 2,
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-11",
+      "new_followers": 3,
+      "cumulative": 5,
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-12",
+      "new_followers": 1,
+      "cumulative": 6,
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-13",
+      "new_followers": 3,
+      "cumulative": 9,
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-14",
+      "new_followers": 1,
+      "cumulative": 10,
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-15",
+      "new_followers": 0,
+      "cumulative": 10,
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-16",
+      "new_followers": 2,
+      "cumulative": 12,
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-17",
+      "new_followers": 10,
+      "cumulative": 22,
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-18",
+      "new_followers": 9,
+      "cumulative": 31,
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-19",
+      "new_followers": 2,
+      "cumulative": 33,
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-20",
+      "new_followers": 3,
+      "cumulative": 36,
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-21",
+      "new_followers": 0,
+      "cumulative": 36,
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-22",
+      "new_followers": 3,
+      "cumulative": 39,
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-23",
+      "new_followers": 2,
+      "cumulative": 41,
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-24",
+      "new_followers": 0,
+      "cumulative": 41,
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-25",
+      "new_followers": 0,
+      "cumulative": 41,
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-26",
+      "new_followers": 0,
+      "cumulative": 41,
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-27",
+      "new_followers": 0,
+      "cumulative": 41,
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-28",
+      "new_followers": 0,
+      "cumulative": 41,
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-29",
+      "new_followers": 0,
+      "cumulative": 41,
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-30",
+      "new_followers": 0,
+      "cumulative": 41,
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-03-31",
+      "new_followers": 0,
+      "cumulative": 41,
+      "month": "2025-03"
+    },
+    {
+      "date": "2025-04-01",
+      "new_followers": 0,
+      "cumulative": 41,
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-02",
+      "new_followers": 0,
+      "cumulative": 41,
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-03",
+      "new_followers": 0,
+      "cumulative": 41,
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-04",
+      "new_followers": 0,
+      "cumulative": 41,
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-05",
+      "new_followers": 1,
+      "cumulative": 42,
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-06",
+      "new_followers": 0,
+      "cumulative": 42,
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-07",
+      "new_followers": 0,
+      "cumulative": 42,
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-08",
+      "new_followers": 0,
+      "cumulative": 42,
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-09",
+      "new_followers": 0,
+      "cumulative": 42,
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-10",
+      "new_followers": 7,
+      "cumulative": 49,
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-11",
+      "new_followers": 6,
+      "cumulative": 55,
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-12",
+      "new_followers": 1,
+      "cumulative": 56,
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-13",
+      "new_followers": 1,
+      "cumulative": 57,
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-14",
+      "new_followers": 1,
+      "cumulative": 58,
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-15",
+      "new_followers": 1,
+      "cumulative": 59,
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-16",
+      "new_followers": 1,
+      "cumulative": 60,
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-17",
+      "new_followers": 0,
+      "cumulative": 60,
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-18",
+      "new_followers": 0,
+      "cumulative": 60,
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-19",
+      "new_followers": 0,
+      "cumulative": 60,
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-20",
+      "new_followers": 2,
+      "cumulative": 62,
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-21",
+      "new_followers": 0,
+      "cumulative": 62,
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-22",
+      "new_followers": 1,
+      "cumulative": 63,
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-23",
+      "new_followers": 0,
+      "cumulative": 63,
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-24",
+      "new_followers": 1,
+      "cumulative": 64,
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-25",
+      "new_followers": 0,
+      "cumulative": 64,
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-26",
+      "new_followers": 2,
+      "cumulative": 66,
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-27",
+      "new_followers": 0,
+      "cumulative": 66,
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-28",
+      "new_followers": 2,
+      "cumulative": 68,
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-29",
+      "new_followers": 0,
+      "cumulative": 68,
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-04-30",
+      "new_followers": 1,
+      "cumulative": 69,
+      "month": "2025-04"
+    },
+    {
+      "date": "2025-05-01",
+      "new_followers": 0,
+      "cumulative": 69,
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-02",
+      "new_followers": 0,
+      "cumulative": 69,
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-03",
+      "new_followers": 0,
+      "cumulative": 69,
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-04",
+      "new_followers": 0,
+      "cumulative": 69,
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-05",
+      "new_followers": 0,
+      "cumulative": 69,
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-06",
+      "new_followers": 0,
+      "cumulative": 69,
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-07",
+      "new_followers": 0,
+      "cumulative": 69,
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-08",
+      "new_followers": 0,
+      "cumulative": 69,
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-09",
+      "new_followers": 0,
+      "cumulative": 69,
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-10",
+      "new_followers": 0,
+      "cumulative": 69,
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-11",
+      "new_followers": 2,
+      "cumulative": 71,
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-12",
+      "new_followers": 5,
+      "cumulative": 76,
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-13",
+      "new_followers": 3,
+      "cumulative": 79,
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-14",
+      "new_followers": 2,
+      "cumulative": 81,
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-15",
+      "new_followers": 2,
+      "cumulative": 83,
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-16",
+      "new_followers": 0,
+      "cumulative": 83,
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-17",
+      "new_followers": 1,
+      "cumulative": 84,
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-18",
+      "new_followers": 0,
+      "cumulative": 84,
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-19",
+      "new_followers": 1,
+      "cumulative": 85,
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-20",
+      "new_followers": 1,
+      "cumulative": 86,
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-21",
+      "new_followers": 1,
+      "cumulative": 87,
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-22",
+      "new_followers": 1,
+      "cumulative": 88,
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-23",
+      "new_followers": 1,
+      "cumulative": 89,
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-24",
+      "new_followers": 1,
+      "cumulative": 90,
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-25",
+      "new_followers": 0,
+      "cumulative": 90,
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-26",
+      "new_followers": 0,
+      "cumulative": 90,
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-27",
+      "new_followers": 0,
+      "cumulative": 90,
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-28",
+      "new_followers": 0,
+      "cumulative": 90,
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-29",
+      "new_followers": 0,
+      "cumulative": 90,
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-30",
+      "new_followers": 0,
+      "cumulative": 90,
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-05-31",
+      "new_followers": 0,
+      "cumulative": 90,
+      "month": "2025-05"
+    },
+    {
+      "date": "2025-06-01",
+      "new_followers": 0,
+      "cumulative": 90,
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-02",
+      "new_followers": 3,
+      "cumulative": 93,
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-03",
+      "new_followers": 0,
+      "cumulative": 93,
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-04",
+      "new_followers": 0,
+      "cumulative": 93,
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-05",
+      "new_followers": 0,
+      "cumulative": 93,
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-06",
+      "new_followers": 0,
+      "cumulative": 93,
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-07",
+      "new_followers": 1,
+      "cumulative": 94,
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-08",
+      "new_followers": 2,
+      "cumulative": 96,
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-09",
+      "new_followers": 0,
+      "cumulative": 96,
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-10",
+      "new_followers": 0,
+      "cumulative": 96,
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-11",
+      "new_followers": 0,
+      "cumulative": 96,
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-12",
+      "new_followers": 1,
+      "cumulative": 97,
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-13",
+      "new_followers": 1,
+      "cumulative": 98,
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-14",
+      "new_followers": 0,
+      "cumulative": 98,
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-15",
+      "new_followers": 0,
+      "cumulative": 98,
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-16",
+      "new_followers": 0,
+      "cumulative": 98,
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-17",
+      "new_followers": 0,
+      "cumulative": 98,
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-18",
+      "new_followers": 0,
+      "cumulative": 98,
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-19",
+      "new_followers": 2,
+      "cumulative": 100,
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-20",
+      "new_followers": 0,
+      "cumulative": 100,
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-21",
+      "new_followers": 0,
+      "cumulative": 100,
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-22",
+      "new_followers": 0,
+      "cumulative": 100,
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-23",
+      "new_followers": 0,
+      "cumulative": 100,
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-24",
+      "new_followers": 2,
+      "cumulative": 102,
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-25",
+      "new_followers": 1,
+      "cumulative": 103,
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-26",
+      "new_followers": 2,
+      "cumulative": 105,
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-27",
+      "new_followers": 2,
+      "cumulative": 107,
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-28",
+      "new_followers": 0,
+      "cumulative": 107,
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-29",
+      "new_followers": 0,
+      "cumulative": 107,
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-06-30",
+      "new_followers": 0,
+      "cumulative": 107,
+      "month": "2025-06"
+    },
+    {
+      "date": "2025-07-01",
+      "new_followers": 1,
+      "cumulative": 108,
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-02",
+      "new_followers": 0,
+      "cumulative": 108,
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-03",
+      "new_followers": 0,
+      "cumulative": 108,
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-04",
+      "new_followers": 0,
+      "cumulative": 108,
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-05",
+      "new_followers": 0,
+      "cumulative": 108,
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-06",
+      "new_followers": 0,
+      "cumulative": 108,
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-07",
+      "new_followers": 0,
+      "cumulative": 108,
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-08",
+      "new_followers": 0,
+      "cumulative": 108,
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-09",
+      "new_followers": 0,
+      "cumulative": 108,
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-10",
+      "new_followers": 0,
+      "cumulative": 108,
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-11",
+      "new_followers": 0,
+      "cumulative": 108,
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-12",
+      "new_followers": 0,
+      "cumulative": 108,
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-13",
+      "new_followers": 0,
+      "cumulative": 108,
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-14",
+      "new_followers": 1,
+      "cumulative": 109,
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-15",
+      "new_followers": 1,
+      "cumulative": 110,
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-16",
+      "new_followers": 0,
+      "cumulative": 110,
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-17",
+      "new_followers": 0,
+      "cumulative": 110,
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-18",
+      "new_followers": 0,
+      "cumulative": 110,
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-19",
+      "new_followers": 0,
+      "cumulative": 110,
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-20",
+      "new_followers": 0,
+      "cumulative": 110,
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-21",
+      "new_followers": 1,
+      "cumulative": 111,
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-22",
+      "new_followers": 0,
+      "cumulative": 111,
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-23",
+      "new_followers": 1,
+      "cumulative": 112,
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-24",
+      "new_followers": 0,
+      "cumulative": 112,
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-25",
+      "new_followers": 0,
+      "cumulative": 112,
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-26",
+      "new_followers": 0,
+      "cumulative": 112,
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-27",
+      "new_followers": 0,
+      "cumulative": 112,
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-28",
+      "new_followers": 0,
+      "cumulative": 112,
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-29",
+      "new_followers": 0,
+      "cumulative": 112,
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-30",
+      "new_followers": 0,
+      "cumulative": 112,
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-07-31",
+      "new_followers": 3,
+      "cumulative": 115,
+      "month": "2025-07"
+    },
+    {
+      "date": "2025-08-01",
+      "new_followers": 0,
+      "cumulative": 115,
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-02",
+      "new_followers": 1,
+      "cumulative": 116,
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-03",
+      "new_followers": 0,
+      "cumulative": 116,
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-04",
+      "new_followers": 0,
+      "cumulative": 116,
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-05",
+      "new_followers": 0,
+      "cumulative": 116,
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-06",
+      "new_followers": 1,
+      "cumulative": 117,
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-07",
+      "new_followers": 0,
+      "cumulative": 117,
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-08",
+      "new_followers": 1,
+      "cumulative": 118,
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-09",
+      "new_followers": 0,
+      "cumulative": 118,
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-10",
+      "new_followers": 1,
+      "cumulative": 119,
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-11",
+      "new_followers": 1,
+      "cumulative": 120,
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-12",
+      "new_followers": 1,
+      "cumulative": 121,
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-13",
+      "new_followers": 1,
+      "cumulative": 122,
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-14",
+      "new_followers": 1,
+      "cumulative": 123,
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-15",
+      "new_followers": 0,
+      "cumulative": 123,
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-16",
+      "new_followers": 0,
+      "cumulative": 123,
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-17",
+      "new_followers": 1,
+      "cumulative": 124,
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-18",
+      "new_followers": 0,
+      "cumulative": 124,
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-19",
+      "new_followers": 0,
+      "cumulative": 124,
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-20",
+      "new_followers": 1,
+      "cumulative": 125,
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-21",
+      "new_followers": 0,
+      "cumulative": 125,
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-22",
+      "new_followers": 0,
+      "cumulative": 125,
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-23",
+      "new_followers": 0,
+      "cumulative": 125,
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-24",
+      "new_followers": 0,
+      "cumulative": 125,
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-25",
+      "new_followers": 1,
+      "cumulative": 126,
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-26",
+      "new_followers": 1,
+      "cumulative": 127,
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-27",
+      "new_followers": 0,
+      "cumulative": 127,
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-28",
+      "new_followers": 1,
+      "cumulative": 128,
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-29",
+      "new_followers": 1,
+      "cumulative": 129,
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-30",
+      "new_followers": 0,
+      "cumulative": 129,
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-08-31",
+      "new_followers": 0,
+      "cumulative": 129,
+      "month": "2025-08"
+    },
+    {
+      "date": "2025-09-01",
+      "new_followers": 0,
+      "cumulative": 129,
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-02",
+      "new_followers": 1,
+      "cumulative": 130,
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-03",
+      "new_followers": 0,
+      "cumulative": 130,
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-04",
+      "new_followers": 0,
+      "cumulative": 130,
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-05",
+      "new_followers": 0,
+      "cumulative": 130,
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-06",
+      "new_followers": 0,
+      "cumulative": 130,
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-07",
+      "new_followers": 0,
+      "cumulative": 130,
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-08",
+      "new_followers": 0,
+      "cumulative": 130,
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-09",
+      "new_followers": 0,
+      "cumulative": 130,
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-10",
+      "new_followers": 0,
+      "cumulative": 130,
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-11",
+      "new_followers": 0,
+      "cumulative": 130,
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-12",
+      "new_followers": 0,
+      "cumulative": 130,
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-13",
+      "new_followers": 0,
+      "cumulative": 130,
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-14",
+      "new_followers": 1,
+      "cumulative": 131,
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-15",
+      "new_followers": 0,
+      "cumulative": 131,
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-16",
+      "new_followers": 0,
+      "cumulative": 131,
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-17",
+      "new_followers": 1,
+      "cumulative": 132,
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-18",
+      "new_followers": 0,
+      "cumulative": 132,
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-19",
+      "new_followers": 1,
+      "cumulative": 133,
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-20",
+      "new_followers": 1,
+      "cumulative": 134,
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-21",
+      "new_followers": 0,
+      "cumulative": 134,
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-22",
+      "new_followers": 0,
+      "cumulative": 134,
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-23",
+      "new_followers": 2,
+      "cumulative": 136,
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-24",
+      "new_followers": 0,
+      "cumulative": 136,
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-25",
+      "new_followers": 0,
+      "cumulative": 136,
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-26",
+      "new_followers": 1,
+      "cumulative": 137,
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-27",
+      "new_followers": 0,
+      "cumulative": 137,
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-28",
+      "new_followers": 0,
+      "cumulative": 137,
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-29",
+      "new_followers": 0,
+      "cumulative": 137,
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-09-30",
+      "new_followers": 0,
+      "cumulative": 137,
+      "month": "2025-09"
+    },
+    {
+      "date": "2025-10-01",
+      "new_followers": 0,
+      "cumulative": 137,
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-02",
+      "new_followers": 0,
+      "cumulative": 137,
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-03",
+      "new_followers": 0,
+      "cumulative": 137,
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-04",
+      "new_followers": 0,
+      "cumulative": 137,
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-05",
+      "new_followers": 0,
+      "cumulative": 137,
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-06",
+      "new_followers": 0,
+      "cumulative": 137,
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-07",
+      "new_followers": 0,
+      "cumulative": 137,
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-08",
+      "new_followers": 1,
+      "cumulative": 138,
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-09",
+      "new_followers": 1,
+      "cumulative": 139,
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-10",
+      "new_followers": 0,
+      "cumulative": 139,
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-11",
+      "new_followers": 0,
+      "cumulative": 139,
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-12",
+      "new_followers": 1,
+      "cumulative": 140,
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-13",
+      "new_followers": 1,
+      "cumulative": 141,
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-14",
+      "new_followers": 0,
+      "cumulative": 141,
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-15",
+      "new_followers": 1,
+      "cumulative": 142,
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-16",
+      "new_followers": 1,
+      "cumulative": 143,
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-17",
+      "new_followers": 0,
+      "cumulative": 143,
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-18",
+      "new_followers": 0,
+      "cumulative": 143,
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-19",
+      "new_followers": 0,
+      "cumulative": 143,
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-20",
+      "new_followers": 0,
+      "cumulative": 143,
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-21",
+      "new_followers": 0,
+      "cumulative": 143,
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-22",
+      "new_followers": 0,
+      "cumulative": 143,
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-23",
+      "new_followers": 1,
+      "cumulative": 144,
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-24",
+      "new_followers": 1,
+      "cumulative": 145,
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-25",
+      "new_followers": 0,
+      "cumulative": 145,
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-26",
+      "new_followers": 0,
+      "cumulative": 145,
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-27",
+      "new_followers": 0,
+      "cumulative": 145,
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-28",
+      "new_followers": 1,
+      "cumulative": 146,
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-29",
+      "new_followers": 0,
+      "cumulative": 146,
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-30",
+      "new_followers": 0,
+      "cumulative": 146,
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-10-31",
+      "new_followers": 0,
+      "cumulative": 146,
+      "month": "2025-10"
+    },
+    {
+      "date": "2025-11-01",
+      "new_followers": 0,
+      "cumulative": 146,
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-02",
+      "new_followers": 0,
+      "cumulative": 146,
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-03",
+      "new_followers": 2,
+      "cumulative": 148,
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-04",
+      "new_followers": 0,
+      "cumulative": 148,
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-05",
+      "new_followers": 0,
+      "cumulative": 148,
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-06",
+      "new_followers": 1,
+      "cumulative": 149,
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-07",
+      "new_followers": 2,
+      "cumulative": 151,
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-08",
+      "new_followers": 7,
+      "cumulative": 158,
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-09",
+      "new_followers": 0,
+      "cumulative": 158,
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-10",
+      "new_followers": 0,
+      "cumulative": 158,
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-11",
+      "new_followers": 0,
+      "cumulative": 158,
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-12",
+      "new_followers": 0,
+      "cumulative": 158,
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-13",
+      "new_followers": 2,
+      "cumulative": 160,
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-14",
+      "new_followers": 0,
+      "cumulative": 160,
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-15",
+      "new_followers": 0,
+      "cumulative": 160,
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-16",
+      "new_followers": 0,
+      "cumulative": 160,
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-17",
+      "new_followers": 0,
+      "cumulative": 160,
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-18",
+      "new_followers": 1,
+      "cumulative": 161,
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-19",
+      "new_followers": 0,
+      "cumulative": 161,
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-20",
+      "new_followers": 0,
+      "cumulative": 161,
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-21",
+      "new_followers": 0,
+      "cumulative": 161,
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-22",
+      "new_followers": 0,
+      "cumulative": 161,
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-23",
+      "new_followers": 0,
+      "cumulative": 161,
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-24",
+      "new_followers": 0,
+      "cumulative": 161,
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-25",
+      "new_followers": 0,
+      "cumulative": 161,
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-26",
+      "new_followers": 0,
+      "cumulative": 161,
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-27",
+      "new_followers": 0,
+      "cumulative": 161,
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-28",
+      "new_followers": 0,
+      "cumulative": 161,
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-29",
+      "new_followers": 0,
+      "cumulative": 161,
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-11-30",
+      "new_followers": 0,
+      "cumulative": 161,
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-12-01",
+      "new_followers": 1,
+      "cumulative": 162,
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-02",
+      "new_followers": 0,
+      "cumulative": 162,
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-03",
+      "new_followers": 0,
+      "cumulative": 162,
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-04",
+      "new_followers": 0,
+      "cumulative": 162,
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-05",
+      "new_followers": 3,
+      "cumulative": 165,
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-06",
+      "new_followers": 1,
+      "cumulative": 166,
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-07",
+      "new_followers": 0,
+      "cumulative": 166,
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-08",
+      "new_followers": 0,
+      "cumulative": 166,
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-09",
+      "new_followers": 0,
+      "cumulative": 166,
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-10",
+      "new_followers": 1,
+      "cumulative": 167,
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-11",
+      "new_followers": 0,
+      "cumulative": 167,
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-12",
+      "new_followers": 0,
+      "cumulative": 167,
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-13",
+      "new_followers": 1,
+      "cumulative": 168,
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-14",
+      "new_followers": 2,
+      "cumulative": 170,
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-15",
+      "new_followers": 1,
+      "cumulative": 171,
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-16",
+      "new_followers": 0,
+      "cumulative": 171,
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-17",
+      "new_followers": 1,
+      "cumulative": 172,
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-18",
+      "new_followers": 1,
+      "cumulative": 173,
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-19",
+      "new_followers": 0,
+      "cumulative": 173,
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-20",
+      "new_followers": 1,
+      "cumulative": 174,
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-21",
+      "new_followers": 0,
+      "cumulative": 174,
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-22",
+      "new_followers": 0,
+      "cumulative": 174,
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-23",
+      "new_followers": 1,
+      "cumulative": 175,
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-24",
+      "new_followers": 0,
+      "cumulative": 175,
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-25",
+      "new_followers": 0,
+      "cumulative": 175,
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-26",
+      "new_followers": 0,
+      "cumulative": 175,
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-27",
+      "new_followers": 0,
+      "cumulative": 175,
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-28",
+      "new_followers": 1,
+      "cumulative": 176,
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-29",
+      "new_followers": 0,
+      "cumulative": 176,
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-30",
+      "new_followers": 0,
+      "cumulative": 176,
+      "month": "2025-12"
+    },
+    {
+      "date": "2025-12-31",
+      "new_followers": 0,
+      "cumulative": 176,
+      "month": "2025-12"
+    },
+    {
+      "date": "2026-01-01",
+      "new_followers": 0,
+      "cumulative": 176,
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-02",
+      "new_followers": 1,
+      "cumulative": 177,
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-03",
+      "new_followers": 0,
+      "cumulative": 177,
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-04",
+      "new_followers": 0,
+      "cumulative": 177,
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-05",
+      "new_followers": 0,
+      "cumulative": 177,
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-06",
+      "new_followers": 0,
+      "cumulative": 177,
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-07",
+      "new_followers": 0,
+      "cumulative": 177,
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-08",
+      "new_followers": 0,
+      "cumulative": 177,
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-09",
+      "new_followers": 0,
+      "cumulative": 177,
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-10",
+      "new_followers": 0,
+      "cumulative": 177,
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-11",
+      "new_followers": 0,
+      "cumulative": 177,
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-12",
+      "new_followers": 1,
+      "cumulative": 178,
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-13",
+      "new_followers": 0,
+      "cumulative": 178,
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-14",
+      "new_followers": 0,
+      "cumulative": 178,
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-15",
+      "new_followers": 1,
+      "cumulative": 179,
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-16",
+      "new_followers": 0,
+      "cumulative": 179,
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-17",
+      "new_followers": 0,
+      "cumulative": 179,
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-18",
+      "new_followers": 3,
+      "cumulative": 182,
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-19",
+      "new_followers": 1,
+      "cumulative": 183,
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-20",
+      "new_followers": 0,
+      "cumulative": 183,
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-21",
+      "new_followers": 0,
+      "cumulative": 183,
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-22",
+      "new_followers": 0,
+      "cumulative": 183,
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-23",
+      "new_followers": 1,
+      "cumulative": 184,
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-24",
+      "new_followers": 0,
+      "cumulative": 184,
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-25",
+      "new_followers": 1,
+      "cumulative": 185,
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-26",
+      "new_followers": 36,
+      "cumulative": 221,
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-27",
+      "new_followers": 28,
+      "cumulative": 249,
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-28",
+      "new_followers": 4,
+      "cumulative": 253,
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-29",
+      "new_followers": 5,
+      "cumulative": 258,
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-30",
+      "new_followers": 4,
+      "cumulative": 262,
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-01-31",
+      "new_followers": 6,
+      "cumulative": 268,
+      "month": "2026-01"
+    },
+    {
+      "date": "2026-02-01",
+      "new_followers": 5,
+      "cumulative": 273,
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-02",
+      "new_followers": 3,
+      "cumulative": 276,
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-03",
+      "new_followers": 1,
+      "cumulative": 277,
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-04",
+      "new_followers": 1,
+      "cumulative": 278,
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-05",
+      "new_followers": 0,
+      "cumulative": 278,
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-06",
+      "new_followers": 1,
+      "cumulative": 279,
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-07",
+      "new_followers": 2,
+      "cumulative": 281,
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-08",
+      "new_followers": 0,
+      "cumulative": 281,
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-09",
+      "new_followers": 1,
+      "cumulative": 282,
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-10",
+      "new_followers": 0,
+      "cumulative": 282,
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-11",
+      "new_followers": 4,
+      "cumulative": 286,
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-12",
+      "new_followers": 6,
+      "cumulative": 292,
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-13",
+      "new_followers": 0,
+      "cumulative": 292,
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-14",
+      "new_followers": 1,
+      "cumulative": 293,
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-15",
+      "new_followers": 1,
+      "cumulative": 294,
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-16",
+      "new_followers": 0,
+      "cumulative": 294,
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-17",
+      "new_followers": 0,
+      "cumulative": 294,
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-18",
+      "new_followers": 1,
+      "cumulative": 295,
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-19",
+      "new_followers": 0,
+      "cumulative": 295,
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-20",
+      "new_followers": 1,
+      "cumulative": 296,
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-21",
+      "new_followers": 2,
+      "cumulative": 298,
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-22",
+      "new_followers": 4,
+      "cumulative": 302,
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-23",
+      "new_followers": 0,
+      "cumulative": 302,
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-24",
+      "new_followers": 4,
+      "cumulative": 306,
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-25",
+      "new_followers": 3,
+      "cumulative": 309,
+      "month": "2026-02"
+    },
+    {
+      "date": "2026-02-26",
+      "new_followers": 0,
+      "cumulative": 309,
+      "month": "2026-02"
+    }
+  ],
+  "top_posts": {
+    "by_impressions": [
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7305233950027780099",
+        "date": "2025-03-11",
+        "impressions": 29257,
+        "day_of_week": "Tuesday",
+        "also_top_engagements": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7421484481884282880",
+        "date": "2026-01-26",
+        "impressions": 18072,
+        "day_of_week": "Monday",
+        "also_top_engagements": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7316110330755997697",
+        "date": "2025-04-10",
+        "impressions": 16878,
+        "day_of_week": "Thursday",
+        "also_top_engagements": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7326969986101469184",
+        "date": "2025-05-10",
+        "impressions": 2210,
+        "day_of_week": "Saturday",
+        "also_top_engagements": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7424373512028573696",
+        "date": "2026-02-03",
+        "impressions": 1847,
+        "day_of_week": "Tuesday",
+        "also_top_engagements": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7392668596411203584",
+        "date": "2025-11-07",
+        "impressions": 1249,
+        "day_of_week": "Friday",
+        "also_top_engagements": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7286452318818988032",
+        "date": "2025-01-18",
+        "impressions": 921,
+        "day_of_week": "Saturday",
+        "also_top_engagements": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7315833614942797824",
+        "date": "2025-04-09",
+        "impressions": 865,
+        "day_of_week": "Wednesday",
+        "also_top_engagements": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7386852262209462274",
+        "date": "2025-10-22",
+        "impressions": 863,
+        "day_of_week": "Wednesday",
+        "also_top_engagements": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7315111538204274688",
+        "date": "2025-04-07",
+        "impressions": 584,
+        "day_of_week": "Monday",
+        "also_top_engagements": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7423099298873233408",
+        "date": "2026-01-30",
+        "impressions": 483,
+        "day_of_week": "Friday",
+        "also_top_engagements": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7410296721043382273",
+        "date": "2025-12-26",
+        "impressions": 445,
+        "day_of_week": "Friday",
+        "also_top_engagements": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7392255337522864128",
+        "date": "2025-11-06",
+        "impressions": 436,
+        "day_of_week": "Thursday",
+        "also_top_engagements": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7315379774753796097",
+        "date": "2025-04-08",
+        "impressions": 342,
+        "day_of_week": "Tuesday",
+        "also_top_engagements": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7316456942317592576",
+        "date": "2025-04-11",
+        "impressions": 305,
+        "day_of_week": "Friday",
+        "also_top_engagements": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7336369502512635905",
+        "date": "2025-06-05",
+        "impressions": 294,
+        "day_of_week": "Thursday",
+        "also_top_engagements": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7429814600558104576",
+        "date": "2026-02-18",
+        "impressions": 291,
+        "day_of_week": "Wednesday",
+        "also_top_engagements": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7313931262270889985",
+        "date": "2025-04-04",
+        "impressions": 290,
+        "day_of_week": "Friday",
+        "also_top_engagements": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7322268619797610498",
+        "date": "2025-04-27",
+        "impressions": 283,
+        "day_of_week": "Sunday",
+        "also_top_engagements": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7352018451743305728",
+        "date": "2025-07-18",
+        "impressions": 276,
+        "day_of_week": "Friday",
+        "also_top_engagements": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7304569817703849985",
+        "date": "2025-03-09",
+        "impressions": 217,
+        "day_of_week": "Sunday",
+        "also_top_engagements": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7422023435851091969",
+        "date": "2026-01-27",
+        "impressions": 200,
+        "day_of_week": "Tuesday",
+        "also_top_engagements": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7426728845518516224",
+        "date": "2026-02-09",
+        "impressions": 197,
+        "day_of_week": "Monday",
+        "also_top_engagements": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7288306222431182848",
+        "date": "2025-01-23",
+        "impressions": 170,
+        "day_of_week": "Thursday",
+        "also_top_engagements": false
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7316841587328606208",
+        "date": "2025-04-12",
+        "impressions": 153,
+        "day_of_week": "Saturday",
+        "also_top_engagements": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7298659444706418689",
+        "date": "2025-02-21",
+        "impressions": 107,
+        "day_of_week": "Friday",
+        "also_top_engagements": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7274743082523262976",
+        "date": "2024-12-17",
+        "impressions": 106,
+        "day_of_week": "Tuesday",
+        "also_top_engagements": false
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7432348431869874176",
+        "date": "2026-02-25",
+        "impressions": 105,
+        "day_of_week": "Wednesday",
+        "also_top_engagements": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7294840029380538368",
+        "date": "2025-02-10",
+        "impressions": 93,
+        "day_of_week": "Monday",
+        "also_top_engagements": false
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7298424620011945985",
+        "date": "2025-02-20",
+        "impressions": 91,
+        "day_of_week": "Thursday",
+        "also_top_engagements": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7282882240601051136",
+        "date": "2025-01-08",
+        "impressions": 73,
+        "day_of_week": "Wednesday",
+        "also_top_engagements": true
+      }
+    ],
+    "by_engagements": [
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7421484481884282880",
+        "date": "2026-01-26",
+        "engagements": 298,
+        "day_of_week": "Monday",
+        "also_top_impressions": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7305233950027780099",
+        "date": "2025-03-11",
+        "engagements": 196,
+        "day_of_week": "Tuesday",
+        "also_top_impressions": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7316110330755997697",
+        "date": "2025-04-10",
+        "engagements": 62,
+        "day_of_week": "Thursday",
+        "also_top_impressions": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7424373512028573696",
+        "date": "2026-02-03",
+        "engagements": 52,
+        "day_of_week": "Tuesday",
+        "also_top_impressions": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7326969986101469184",
+        "date": "2025-05-10",
+        "engagements": 40,
+        "day_of_week": "Saturday",
+        "also_top_impressions": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7392255337522864128",
+        "date": "2025-11-06",
+        "engagements": 20,
+        "day_of_week": "Thursday",
+        "also_top_impressions": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7392668596411203584",
+        "date": "2025-11-07",
+        "engagements": 17,
+        "day_of_week": "Friday",
+        "also_top_impressions": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7315111538204274688",
+        "date": "2025-04-07",
+        "engagements": 16,
+        "day_of_week": "Monday",
+        "also_top_impressions": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7322268619797610498",
+        "date": "2025-04-27",
+        "engagements": 15,
+        "day_of_week": "Sunday",
+        "also_top_impressions": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7429814600558104576",
+        "date": "2026-02-18",
+        "engagements": 15,
+        "day_of_week": "Wednesday",
+        "also_top_impressions": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7386852262209462274",
+        "date": "2025-10-22",
+        "engagements": 14,
+        "day_of_week": "Wednesday",
+        "also_top_impressions": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7423099298873233408",
+        "date": "2026-01-30",
+        "engagements": 13,
+        "day_of_week": "Friday",
+        "also_top_impressions": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7316456942317592576",
+        "date": "2025-04-11",
+        "engagements": 12,
+        "day_of_week": "Friday",
+        "also_top_impressions": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7336369502512635905",
+        "date": "2025-06-05",
+        "engagements": 11,
+        "day_of_week": "Thursday",
+        "also_top_impressions": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7432348431869874176",
+        "date": "2026-02-25",
+        "engagements": 9,
+        "day_of_week": "Wednesday",
+        "also_top_impressions": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7410296721043382273",
+        "date": "2025-12-26",
+        "engagements": 9,
+        "day_of_week": "Friday",
+        "also_top_impressions": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7313931262270889985",
+        "date": "2025-04-04",
+        "engagements": 8,
+        "day_of_week": "Friday",
+        "also_top_impressions": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7352018451743305728",
+        "date": "2025-07-18",
+        "engagements": 8,
+        "day_of_week": "Friday",
+        "also_top_impressions": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7304569817703849985",
+        "date": "2025-03-09",
+        "engagements": 7,
+        "day_of_week": "Sunday",
+        "also_top_impressions": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7426728845518516224",
+        "date": "2026-02-09",
+        "engagements": 7,
+        "day_of_week": "Monday",
+        "also_top_impressions": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7282882240601051136",
+        "date": "2025-01-08",
+        "engagements": 6,
+        "day_of_week": "Wednesday",
+        "also_top_impressions": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7315379774753796097",
+        "date": "2025-04-08",
+        "engagements": 6,
+        "day_of_week": "Tuesday",
+        "also_top_impressions": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7422023435851091969",
+        "date": "2026-01-27",
+        "engagements": 6,
+        "day_of_week": "Tuesday",
+        "also_top_impressions": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7298424620011945985",
+        "date": "2025-02-20",
+        "engagements": 5,
+        "day_of_week": "Thursday",
+        "also_top_impressions": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7316841587328606208",
+        "date": "2025-04-12",
+        "engagements": 5,
+        "day_of_week": "Saturday",
+        "also_top_impressions": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7315833614942797824",
+        "date": "2025-04-09",
+        "engagements": 4,
+        "day_of_week": "Wednesday",
+        "also_top_impressions": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7286452318818988032",
+        "date": "2025-01-18",
+        "engagements": 3,
+        "day_of_week": "Saturday",
+        "also_top_impressions": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7298659444706418689",
+        "date": "2025-02-21",
+        "engagements": 2,
+        "day_of_week": "Friday",
+        "also_top_impressions": true
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7275463761430261760",
+        "date": "2024-12-19",
+        "engagements": 1,
+        "day_of_week": "Thursday",
+        "also_top_impressions": false
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7296122216021155842",
+        "date": "2025-02-14",
+        "engagements": 1,
+        "day_of_week": "Friday",
+        "also_top_impressions": false
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7278033842660081664",
+        "date": "2024-12-26",
+        "engagements": 0,
+        "day_of_week": "Thursday",
+        "also_top_impressions": false
+      }
+    ]
+  },
+  "demographics": {
+    "job_titles": [
+      {
+        "name": "Data Engineer",
+        "percentage": 16.79
+      },
+      {
+        "name": "Software Engineer",
+        "percentage": 5.34
+      },
+      {
+        "name": "Data Scientist",
+        "percentage": 2.75
+      },
+      {
+        "name": "Data Analyst",
+        "percentage": 2.44
+      },
+      {
+        "name": "Founder",
+        "percentage": 1.68
+      },
+      {
+        "name": "Senior",
+        "percentage": 43.36
+      },
+      {
+        "name": "Entry",
+        "percentage": 26.56
+      },
+      {
+        "name": "Manager",
+        "percentage": 5.34
+      },
+      {
+        "name": "Director",
+        "percentage": 2.9
+      },
+      {
+        "name": "VP",
+        "percentage": 2.14
+      },
+      {
+        "name": "10,001+ employees",
+        "percentage": 27.02
+      },
+      {
+        "name": "5001-10,000 employees",
+        "percentage": 10.38
+      },
+      {
+        "name": "51-200 employees",
+        "percentage": 9.47
+      },
+      {
+        "name": "11-50 employees",
+        "percentage": 7.63
+      },
+      {
+        "name": "1001-5000 employees",
+        "percentage": 7.48
+      },
+      {
+        "name": "AUTO1 Group",
+        "percentage": 3.82
+      },
+      {
+        "name": "DataVinci Analytics Agency",
+        "percentage": 1.37
+      },
+      {
+        "name": "Tata Consultancy Services",
+        "percentage": 1.22
+      }
+    ],
+    "locations": [
+      {
+        "name": "Greater Bengaluru Area",
+        "percentage": 9.01
+      },
+      {
+        "name": "Berlin Metropolitan Area",
+        "percentage": 8.7
+      },
+      {
+        "name": "Greater Delhi Area",
+        "percentage": 5.95
+      },
+      {
+        "name": "Greater Hyderabad Area",
+        "percentage": 5.65
+      },
+      {
+        "name": "Mumbai Metropolitan Region",
+        "percentage": 4.73
+      }
+    ],
+    "industries": [
+      {
+        "name": "IT Services and IT Consulting",
+        "percentage": 32.67
+      },
+      {
+        "name": "Software Development",
+        "percentage": 11.15
+      },
+      {
+        "name": "Data Infrastructure and Analytics",
+        "percentage": 8.24
+      },
+      {
+        "name": "Spectator Sports",
+        "percentage": 7.48
+      },
+      {
+        "name": "Technology, Information and Internet",
+        "percentage": 4.73
+      }
+    ]
+  },
+  "patterns": {
+    "by_day_of_week": [
+      {
+        "day": "Monday",
+        "avg_impressions": 344,
+        "avg_engagements": 5,
+        "avg_engagement_rate": 1.476
+      },
+      {
+        "day": "Tuesday",
+        "avg_impressions": 298,
+        "avg_engagements": 4,
+        "avg_engagement_rate": 1.244
+      },
+      {
+        "day": "Wednesday",
+        "avg_impressions": 170,
+        "avg_engagements": 2,
+        "avg_engagement_rate": 1.02
+      },
+      {
+        "day": "Thursday",
+        "avg_impressions": 207,
+        "avg_engagements": 2,
+        "avg_engagement_rate": 0.82
+      },
+      {
+        "day": "Friday",
+        "avg_impressions": 204,
+        "avg_engagements": 2,
+        "avg_engagement_rate": 0.802
+      },
+      {
+        "day": "Saturday",
+        "avg_impressions": 116,
+        "avg_engagements": 1,
+        "avg_engagement_rate": 1.095
+      },
+      {
+        "day": "Sunday",
+        "avg_impressions": 157,
+        "avg_engagements": 2,
+        "avg_engagement_rate": 0.98
+      }
+    ],
+    "monthly": [
+      {
+        "month": "2025-02",
+        "impressions": 80,
+        "engagements": 1,
+        "avg_engagement_rate": 1.25,
+        "new_followers": 1
+      },
+      {
+        "month": "2025-03",
+        "impressions": 29924,
+        "engagements": 211,
+        "avg_engagement_rate": 0.705,
+        "new_followers": 40
+      },
+      {
+        "month": "2025-04",
+        "impressions": 19898,
+        "engagements": 131,
+        "avg_engagement_rate": 0.658,
+        "new_followers": 28
+      },
+      {
+        "month": "2025-05",
+        "impressions": 2600,
+        "engagements": 44,
+        "avg_engagement_rate": 1.692,
+        "new_followers": 21
+      },
+      {
+        "month": "2025-06",
+        "impressions": 467,
+        "engagements": 12,
+        "avg_engagement_rate": 2.57,
+        "new_followers": 17
+      },
+      {
+        "month": "2025-07",
+        "impressions": 327,
+        "engagements": 7,
+        "avg_engagement_rate": 2.141,
+        "new_followers": 8
+      },
+      {
+        "month": "2025-08",
+        "impressions": 136,
+        "engagements": 1,
+        "avg_engagement_rate": 0.735,
+        "new_followers": 14
+      },
+      {
+        "month": "2025-09",
+        "impressions": 100,
+        "engagements": 1,
+        "avg_engagement_rate": 1.0,
+        "new_followers": 8
+      },
+      {
+        "month": "2025-10",
+        "impressions": 624,
+        "engagements": 13,
+        "avg_engagement_rate": 2.083,
+        "new_followers": 9
+      },
+      {
+        "month": "2025-11",
+        "impressions": 1978,
+        "engagements": 36,
+        "avg_engagement_rate": 1.82,
+        "new_followers": 15
+      },
+      {
+        "month": "2025-12",
+        "impressions": 363,
+        "engagements": 6,
+        "avg_engagement_rate": 1.653,
+        "new_followers": 15
+      },
+      {
+        "month": "2026-01",
+        "impressions": 17085,
+        "engagements": 299,
+        "avg_engagement_rate": 1.75,
+        "new_followers": 92
+      },
+      {
+        "month": "2026-02",
+        "impressions": 4406,
+        "engagements": 106,
+        "avg_engagement_rate": 2.406,
+        "new_followers": 41
+      }
+    ],
+    "top_follower_spikes": [
+      {
+        "date": "2026-01-26",
+        "new_followers": 36,
+        "cumulative": 221,
+        "month": "2026-01"
+      },
+      {
+        "date": "2026-01-27",
+        "new_followers": 28,
+        "cumulative": 249,
+        "month": "2026-01"
+      },
+      {
+        "date": "2025-03-17",
+        "new_followers": 10,
+        "cumulative": 22,
+        "month": "2025-03"
+      },
+      {
+        "date": "2025-03-18",
+        "new_followers": 9,
+        "cumulative": 31,
+        "month": "2025-03"
+      },
+      {
+        "date": "2025-04-10",
+        "new_followers": 7,
+        "cumulative": 49,
+        "month": "2025-04"
+      }
+    ],
+    "top_impression_days": [
+      {
+        "date": "2026-01-26",
+        "impressions": 7524,
+        "engagements": 161,
+        "engagement_rate": 2.14,
+        "day_of_week": "Monday",
+        "month": "2026-01"
+      },
+      {
+        "date": "2025-04-11",
+        "impressions": 5792,
+        "engagements": 22,
+        "engagement_rate": 0.38,
+        "day_of_week": "Friday",
+        "month": "2025-04"
+      },
+      {
+        "date": "2026-01-27",
+        "impressions": 5577,
+        "engagements": 85,
+        "engagement_rate": 1.524,
+        "day_of_week": "Tuesday",
+        "month": "2026-01"
+      },
+      {
+        "date": "2025-04-10",
+        "impressions": 5177,
+        "engagements": 21,
+        "engagement_rate": 0.406,
+        "day_of_week": "Thursday",
+        "month": "2025-04"
+      },
+      {
+        "date": "2025-03-17",
+        "impressions": 5062,
+        "engagements": 39,
+        "engagement_rate": 0.77,
+        "day_of_week": "Monday",
+        "month": "2025-03"
+      }
+    ]
+  }
+}
